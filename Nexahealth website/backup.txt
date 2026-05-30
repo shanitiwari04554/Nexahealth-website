@@ -1,0 +1,965 @@
+
+
+
+
+
+
+
+  <span id="servicespage" class=""></span>
+  <!-- Services Section Starting from here -->
+  <div class="pt-2">
+    <section class="pt-5 text-center container-fluid bg-body-tertiary">
+      <div class="row py-lg-3 pt-2">
+        <div class="col-lg-8 mx-auto">
+          <h6 class="text-primary fs-5 fw-bold smallheading"><span class="childheading">Our Service's</span></h6>
+          <h1 class="fw-bold display-5">Our Healthcare Service's</h1>
+          <p class="lead text-body-secondary px-5">Something short and leading about the collection below—its
+            contents,
+            the
+            creator, etc. Make it short and sweet, but not too short so folks don’t simply skip over it entirely.</p>
+        </div>
+      </div>
+    </section>
+    <section class="bg-white">
+      <div class="row container m-auto  text-center py-4">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 ">
+          <div class="card mb-4 rounded-3 border-success" style="border-bottom: 4px solid #19ce67" ;>
+            <div class="card-header py-3 border-success">
+              <img src="medicines.png" alt="" class="border p-2 shadow"
+                style="height: 4rem; width: 4rem; border-radius: 50%; background: #39f48a;">
+              <h4 class="my-0 fw-normal">Free</h4>
+            </div>
+            <div class="card-body">
+              <h2 class="card-title pricing-card-title">Medicine</h2>
+              <ul class="list-unstyled mt-3 mb-4">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis odit, unde fugiat autem earum
+                  luptatem
+                  sequuntur.</p>
+              </ul>
+              <button type="button" class="w-80 btn btn-sm button-btn-sm">Read More</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12">
+          <div class="card mb-4 rounded-3 border-success" style="border-bottom: 4px solid #19ce67" ;>
+            <div class="card-header py-3 border-success">
+              <img src="brain-and-head.png" alt="" class="border p-2 shadow"
+                style="height: 4rem; width: 4rem; border-radius: 50%; background: #39f48a;">
+              <h4 class="my-0 fw-normal">Pro</h4>
+            </div>
+            <div class="card-body">
+              <h2 class="card-title pricing-card-title">Neurology</h2>
+              <ul class="list-unstyled mt-3 mb-4">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis odit, unde fugiat autem earum
+                  luptatem
+                  sequuntur.</p>
+              </ul>
+              <button type="button" class="w-80 btn btn-sm button-btn-sm">Read More</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12">
+          <div class="card mb-4 rounded-3 border-success" style="border-bottom: 4px solid #19ce67" ;>
+            <div class="card-header py-3 border-success">
+              <img src="eye.png" alt="" class="border p-2 shadow"
+                style="height: 4rem; width: 4rem; border-radius: 50%; background: #39f48a;">
+              <h4 class="my-0 fw-normal">Enterprise</h4>
+            </div>
+            <div class="card-body">
+              <h2 class="card-title pricing-card-title">Eye Care</h2>
+              <ul class="list-unstyled mt-3 mb-4">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis odit, unde fugiat autem earum
+                  luptatem
+                  sequuntur.</p>
+              </ul>
+              <button type="button" class="w-80 btn btn-sm button-btn-sm">Read More</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12">
+          <div class="card mb-4 rounded-3 border-success" style="border-bottom: 4px solid #19ce67" ;>
+            <div class="card-header py-3 border-success">
+              <img src="cardiology.png" alt="" class="border p-2 shadow"
+                style="height: 4rem; width: 4rem; border-radius: 50%; background: #39f48a;">
+              <h4 class="my-0 fw-normal">Free</h4>
+            </div>
+            <div class="card-body">
+              <h2 class="card-title pricing-card-title">Cardiology</h2>
+              <ul class="list-unstyled mt-3 mb-4">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis odit, unde fugiat autem earum
+                  luptatem
+                  sequuntur.</p>
+              </ul>
+              <button type="button" class="w-80 btn btn-sm button-btn-sm">Read More</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12">
+          <div class="card mb-4 rounded-3 border-success" style="border-bottom: 4px solid #19ce67" ;>
+            <div class="card-header py-3 border-success">
+              <img src="dental-care.png" alt="" class="border p-2 shadow"
+                style="height: 4rem; width: 4rem; border-radius: 50%; background: #39f48a;">
+              <h4 class="my-0 fw-normal">Pro</h4>
+            </div>
+            <div class="card-body">
+              <h2 class="card-title pricing-card-title">Dental Care</h2>
+              <ul class="list-unstyled mt-3 mb-4">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis odit, unde fugiat autem earum
+                  luptatem
+                  sequuntur.</p>
+              </ul>
+              <button type="button" class="w-80 btn btn-sm button-btn-sm">Read More</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12">
+          <div class="card mb-3 rounded-3 border-success" style="border-bottom: 4px solid #19ce67" ;>
+            <div class="card-header py-3 border-success">
+              <img src="lungs.png" alt="" class="border p-2 shadow"
+                style="height: 4rem; width: 4rem; border-radius: 50%; background: #39f48a;">
+              <h4 class="my-0 fw-normal">Enterprise</h4>
+            </div>
+            <div class="card-body">
+              <h2 class="card-title pricing-card-title">Pulmonary</h2>
+              <ul class="list-unstyled mt-3 mb-4">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis odit, unde fugiat autem earum
+                  luptatem
+                  sequuntur.</p>
+              </ul>
+              <button type="button" class="w-80 btn btn-sm button-btn-sm">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+ 
+
+
+
+
+  <span id="teampage" class=""></span>
+  <!-- Team Section Starting from here -->
+  <div class="pt-2">
+    <section class="pt-5 text-center container-fluid bg-body-tertiary">
+      <div class="row py-lg-3 pt-2">
+        <div class="col-lg-8 mx-auto">
+          <h6 class="text-primary fs-5 fw-bold smallheading"><span class="childheading">Our Doctor's</span></h6>
+          <h1 class="fw-bold display-5">Our Expert Doctor's</h1>
+          <p class="lead text-body-secondary px-5">Something short and leading about the collection below—its
+            contents,
+            the
+            creator, etc. Make it short and sweet, but not too short so folks don't simply skip over it entirely.</p>
+        </div>
+      </div>
+    </section>
+    <section class="bg-white">
+      <div class="container album py-5 ">
+        <div class="container">
+          <div class="row px-lg-5">
+            <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 team-img mb-2">
+              <div class="card shadow-sm">
+                <img src="avatar_01.jpg" alt="" class="img-thumbnail">
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 team-img mb-2">
+              <div class="card shadow-sm">
+                <img src="avatar_02.jpg" alt="" class="img-thumbnail">
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 team-img mb-2">
+              <div class="card shadow-sm">
+                <img src="avatar_03.jpg" alt="" class="img-thumbnail">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+  <span id="newspage" class=""></span>
+  <!-- Newssection Starting from here -->
+  <div class="pt-2">
+    <section class="pt-5 text-center container-fluid bg-body-tertiary">
+      <div class="row py-lg-3 pt-2">
+        <div class="col-lg-8 mx-auto">
+          <h6 class="text-primary fs-5 fw-bold smallheading"><span class="childheading">New's</span></h6>
+          <h1 class="fw-bold display-5">Our Latest New's</h1>
+          <p class="lead text-body-secondary px-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore
+            perferendis deleniti illum necessitati voluptates ipsum, ratione dolorum veritatis minus mollitia placeat
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="">
+      <div class="container py-lg-5 py-5 ">
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+          <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 newsimgbox">
+            <div class="card shadow-sm newsimgcorner">
+              <img src="portfolio-4.jpg" alt="" class="img-fluid p-3 newsimg">
+              <div class="card-body">
+                <h5 class="">Aspirin for prevention</h5>
+                <br>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt recusandae
+                  suscipit commodi quis molestiae. Nihil magnam iure iste</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="w-80 btn btn-sm button-btn-sm m-auto">Read More</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 newsimgbox">
+            <div class="card shadow-sm newsimgcorner">
+              <img src="portfolio-3.jpg" alt="" class="img-fluid p-3 newsimg">
+              <div class="card-body">
+                <h5 class="">New Operating Suites</h5>
+                <br>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt recusandae
+                  suscipit commodi quis molestiae. Nihil magnam iure iste</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="w-80 btn btn-sm button-btn-sm m-auto">Read More</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 newsimgbox">
+            <div class="card shadow-sm newsimgcorner">
+              <img src="portfolio-5.jpg" alt="" class="img-fluid p-3 newsimg">
+              <div class="card-body">
+                <h5 class="">Medical Specialty Health</h5>
+                <br>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt recusandae
+                  suscipit commodi quis molestiae. Nihil magnam iure iste</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="btn-group">
+                    <button type="button" class="w-80 btn btn-sm button-btn-sm m-auto">Read More</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+ 
+  <span id="faqpage" class=""></span>
+  <!-- faqs Section Starting from here -->
+  <div class="pt-2">
+    <section class="pt-5 text-center container-fluid bg-body-tertiary">
+      <div class="row py-lg-3 pt-2">
+        <div class="col-lg-8 mx-auto">
+          <h6 class="text-primary fs-5 fw-bold smallheading"><span class="childheading">Faq's</span></h6>
+          <h1 class="fw-bold display-5">Frequently Asked Questions</h1>
+          <p class="lead text-body-secondary px-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore
+            perferendis deleniti illum necessitati voluptates ipsum, ratione dolorum veritatis minus mollitia placeat
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container bg-white">
+      <div class="py-5">
+        <div class="row">
+          <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+            <img src="pexels-vidal-balielo-jr-3376799.jpg" alt="" class="img-fluid bookingimg-slide">
+          </div>
+
+          <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 pt-5">
+            <div class="accordion accordion-flush" id="accordionFlushExample">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-headingOne">
+                  <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                    What can me expect at the first appointment?
+                  </button>
+                </h2>
+                <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne"
+                  data-bs-parent="#accordionFlushExample">
+                  <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae,
+                    similique vel officia laboriosam autem aperiam distinctio fugiat a repudiandae nihil quis nesciunt
+                    hic sit. Facere animi voluptate nobis asperiores quis nesciunt hic sit. Facere animi voluptate
+                    nobis
+                    ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae, similique vel officia laboriosam
+                    laboriosam autem aperiam distinctio fugiat</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-headingTwo">
+                  <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                    What should I do if I miss my appointment?
+                  </button>
+                </h2>
+                <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo"
+                  data-bs-parent="#accordionFlushExample">
+                  <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae,
+                    similique vel officia laboriosam autem aperiam distinctio fugiat a repudiandae nihil quis nesciunt
+                    hic sit. Facere animi voluptate nobis asperiores quis nesciunt hic sit. Facere animi voluptate
+                    nobis
+                    ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae, similique vel officia laboriosam
+                    laboriosam autem aperiam distinctio fugiat</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-headingThree">
+                  <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                    What is the fee for doctors if visit home?
+                  </button>
+                </h2>
+                <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree"
+                  data-bs-parent="#accordionFlushExample">
+                  <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae,
+                    similique vel officia laboriosam autem aperiam distinctio fugiat a repudiandae nihil quis nesciunt
+                    hic sit. Facere animi voluptate nobis asperiores quis nesciunt hic sit. Facere animi voluptate
+                    nobis
+                    ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae, similique vel officia laboriosam
+                    laboriosam autem aperiam distinctio fugiat</div>
+                </div>
+              </div>
+
+
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-headingfour">
+                  <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapsefour" aria-expanded="false" aria-controls="flush-collapsefour">
+                    What is an academic medical center?
+                  </button>
+                </h2>
+                <div id="flush-collapsefour" class="accordion-collapse collapse" aria-labelledby="flush-headingfour"
+                  data-bs-parent="#accordionFlushExample">
+                  <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae,
+                    similique vel officia laboriosam autem aperiam distinctio fugiat a repudiandae nihil quis nesciunt
+                    hic sit. Facere animi voluptate nobis asperiores quis nesciunt hic sit. Facere animi voluptate
+                    nobis
+                    ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae, similique vel officia laboriosam
+                    laboriosam autem aperiam distinctio fugiat.</div>
+                </div>
+              </div>
+
+
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-headingfive">
+                  <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapsefive" aria-expanded="false" aria-controls="flush-collapsefive">
+                    How are residents supervised?
+                  </button>
+                </h2>
+                <div id="flush-collapsefive" class="accordion-collapse collapse" aria-labelledby="flush-headingfive"
+                  data-bs-parent="#accordionFlushExample">
+                  <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae,
+                    similique vel officia laboriosam autem aperiam distinctio fugiat a repudiandae nihil quis nesciunt
+                    hic sit. Facere animi voluptate nobis asperiores quis nesciunt hic sit. Facere animi voluptate
+                    nobis
+                    ipsum dolor sit amet, consectetur adipisicing elit. Aut, beatae, similique vel officia laboriosam
+                    laboriosam autem aperiam distinctio fugiat</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+
+
+
+
+
+
+  <!-- Pricing Section Starting from here -->
+  <span id="pricingpage" class=""></span>
+  <div class="pt-2">
+    <section class="pt-5 text-center container-fluid bg-body-tertiary">
+      <div class="row py-lg-3 pt-2">
+        <div class="col-lg-8 mx-auto">
+          <h6 class="text-primary fs-5 fw-bold smallheading"><span class="childheading">Pricing</span></h6>
+          <h1 class="fw-bold display-5">Our Pricing Plan</h1>
+          <p class="lead text-body-secondary px-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore
+            perferendis deleniti illum necessitati voluptates ipsum, ratione dolorum veritatis minus mollitia placeat
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="">
+      <main class="container">
+        <div class="row  text-center">
+          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p-4 pricing-card">
+            <div class="card mb-4 rounded-3 shadow-sm" style="border-bottom: 20px solid #19ce67;">
+              <div class="card-header py-3">
+                <h4 class="my-0 fw-normal">Free</h4>
+              </div>
+              <div class="card-body">
+                <h1 class="card-title pricing-card-title"><strong>$59</strong></h1>
+                <h6 class=""><small>/Monthly</small></h6>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li class="" style="line-height: 250%;">All Basic Services</li>
+                  <li class="" style="line-height: 250%;">Free Equipment Use</li>
+                  <li class="" style="line-height: 250%;">5 Days Appointment</li>
+                  <li class="" style="line-height: 250%;">Advanced Options</li>
+                  <li class="" style="line-height: 250%;">24/7 Support</li>
+                </ul>
+                <button type="button" class="btn btn-lg button-btn-lg">BUY NOW</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p-4 pricing-card">
+            <div class="card mb-4 rounded-3 shadow-sm" style="border-bottom: 20px solid #19ce67
+            ;">
+              <div class="card-header py-3">
+                <h4 class="my-0 fw-normal">Pro</h4>
+              </div>
+              <div class="card-body">
+                <h1 class="card-title pricing-card-title"><strong>$99</strong></h1>
+                <h6 class=""><small>/Monthly</small></h6>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li class="" style="line-height: 250%;">All Basic Services</li>
+                  <li class="" style="line-height: 250%;">Free Equipment Use</li>
+                  <li class="" style="line-height: 250%;">5 Days Appointment</li>
+                  <li class="" style="line-height: 250%;">Advanced Options</li>
+                  <li class="" style="line-height: 250%;">24/7 Support</li>
+                </ul>
+                <button type="button" class="btn btn-lg button-btn-lg">BUY NOW</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p-4 pricing-card">
+            <div class="card mb-4 rounded-3 shadow-sm" style="border-bottom: 20px solid #19ce67
+            ;">
+              <div class="card-header py-3 ">
+                <h4 class="my-0 fw-normal">Enterprise</h4>
+              </div>
+              <div class="card-body">
+                <h1 class="card-title pricing-card-title"><strong>$150</strong></h1>
+                <h6 class=""><small>/Monthly</small></h6>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li class="" style="line-height: 250%;">All Basic Services</li>
+                  <li class="" style="line-height: 250%;">Free Equipment Use</li>
+                  <li class="" style="line-height: 250%;">5 Days Appointment</li>
+                  <li class="" style="line-height: 250%;">Advanced Options</li>
+                  <li class="" style="line-height: 250%;">24/7 Support</li>
+                </ul>
+                <button type="button" class="btn btn-lg button-btn-lg">BUY NOW</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </section>
+  </div>
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+  <!-- Book Appointement Section Starting from here -->
+  <div class="p-5">
+    <div class="row">
+      <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 border p-4 shadow bg-light mb-2">
+        <div class="col-12">
+          <h6 class="text-primary fs-5 fw-bold smallheading"><span class="childheading">Make An Appointment</span>
+          </h6>
+          <h1 class="fw-normal text-secondary fs-2 text-uppercase mb-4">We Are Here For You</h1>
+        </div>
+        <form action="https://formsubmit.co/44d54d911aae65268cec104d4f659196" method="POST"
+          class="row g-1 needs-validation" novalidate autocomplete="off">
+          <div class="col-sm-12 col-md-6 col-lg-6">
+            <label for="validationCustomname" class="form-label">First name</label>
+            <input type="text" class="form-control" id="validationCustomname" name="name" value="Alex" required>
+            <div class="valid-feedback">
+              Looks good!
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-6">
+            <label for="validationCustommobile" class="form-label">Mobile No</label>
+            <input type="text" class="form-control" id="validationCustommobile" name="mobile" value="" required>
+            <div class="invalid-feedback">
+              Please provide Mobile No.
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-6">
+            <label for="validationCustomemail" class="form-label">Email Id</label>
+            <div class="input-group has-validation">
+              <input type="text" class="form-control" id="validationCustomemail" name="email" value=""
+                aria-describedby="inputGroupPrepend" required>
+              <div class="invalid-feedback">
+                Fill Your @Email.
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-6">
+            <label for="validationCustomdate" class="form-label">Preffered Date</label>
+            <input type="text" class="form-control" id="validationCustomdate" name="date" value="" required>
+            <div class="invalid-feedback">
+              Please provide a Date.
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-12 col-lg-6">
+            <label for="validationCustomtime" class="form-label">Preffered Time</label>
+            <select class="form-select" id="validationCustomtime" name="time" required>
+              <option selected disabled value="">Choose...</option>
+              <option> 8am - 9am</option>
+              <option> 9am - 10am</option>
+              <option>10am - 11am</option>
+              <option>11am - 12pm</option>
+              <option>12pm - 1pm</option>
+            </select>
+            <div class="invalid-feedback">
+              Please select Time Slot.
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-12 col-lg-6">
+            <label for="validationCustomtime" class="form-label">Consultation For</label>
+            <select class="form-select" id="validationCustomtime" name="time" required>
+              <option selected disabled value="">Choose...</option>
+              <option>Choose Service#1</option>
+              <option>Choose Service#2</option>
+              <option>Choose Service#3</option>
+              <option>Choose Service#4</option>
+              <option>Choose Service#5</option>
+            </select>
+            <div class="invalid-feedback">
+              Please select Time Slot.
+            </div>
+          </div>
+          <div class="col-12 mt-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
+              <label class="form-check-label" for="invalidCheck">
+                Agree to terms and conditions
+              </label>
+              <div class="invalid-feedback">
+                You must agree before submitting.
+              </div>
+            </div>
+          </div>
+
+          <input type="hidden" name="_subject" value="New Form Submission Done!">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_cc" value="jayantpchp@gmail.com">
+          <input type="hidden" name="_next" value="https://hexahospital.netlify.app//">
+          <input type="text" name="_honey" style="display:none">
+          <input type="hidden" class="hidden" name="_blacklist" value="spammy pattern, banned term, phrase">
+
+          <div class="col-12">
+
+            <button type="submit" class="btn btn-lg button-btn-lg">Submit Form</button>
+
+          </div>
+        </form>
+      </div>
+      <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 ">
+        <img src="pexels-thirdman-5327653.jpg" alt="" class="img-fluid bookingimg-slide">
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <div class="displayimg">
+    <section class="">
+      <div class="containerp-5 text-center rounded-5 p-4">
+        <h1 class="" style="font-style: italic;">Are You looking For Body <br>Care Consultation?</h1>
+        <p class="col-lg-6 mx-auto mb-4 p-2" style="width: 80%;">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas pariatur molestias nostrum ipsa quam quasi?
+        </p>
+        <button type="button" class="btn btn-md btn-success" data-bs-toggle="modal" data-bs-target="#exampleModal">Book
+          Appointment</button>
+      </div>
+    </section>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Contact us  -->
+  <span id="contactuspage" class=""></span>
+  <!-- Contact page starting from here -->
+  <div class="footer text-white pt-2" style="background-color: #122738;">
+    <section class="p-5">
+      <div class="container text-center text-md-start mt-">
+        <!-- Grid row -->
+        <div class="row mt-3">
+          <!-- Grid column 1-->
+          <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12 mb-4">
+            <!-- Content -->
+            <h6 class="text-uppercase fw-bold mb-4 childheading fs-4">
+              <img src="Screenshot (12).png" alt="" class="img-fluid hospitaldownlogo">
+            </h6>
+            <p>
+              Lorem ipsum dolor, sit amet earum consectetur adipisicing elit. Cupiditate rerum quidem fugiat sapiente!
+              Iusto quae perspiciatis amet earum consectetur
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column 2-->
+          <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12 mb-4 px-5">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4 childheading fs-4">
+              Departments
+            </h6>
+            <p>
+              <a href="#!" class="text-reset" style="text-decoration: none;">Medicine</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset" style="text-decoration: none;">Neurology</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset" style="text-decoration: none;">Eye Care</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset" style="text-decoration: none;">Cardiology</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset" style="text-decoration: none;">Dental Care</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset" style="text-decoration: none;">Pulmonary</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column 3-->
+          <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4 childheading fs-4">Opening Hours</h6>
+            <div class="row  mb-3 p-1" style="border-bottom: 2px solid #19ce67;">
+              <div class="col-sm">
+                Mon-Tue
+              </div>
+              <div class="col-sm">
+                6:00AM-10:00PM
+              </div>
+            </div>
+            <div class="row  mb-3 p-1" style="border-bottom: 2px solid #19ce67;">
+              <div class="col-sm">
+                Wed-Thu
+              </div>
+              <div class="col-sm">
+                6:00AM-10:00PM
+              </div>
+            </div>
+            <div class="row  mb-3 p-1" style="border-bottom: 2px solid #19ce67;">
+              <div class="col-sm">
+                Fri-Sat
+              </div>
+              <div class="col-sm">
+                6:00AM-10:00PM
+              </div>
+            </div>
+            <div class="row  mb-3 p-1" style="border-bottom: 2px solid #19ce67;">
+              <div class="col-sm">
+                Sunday
+              </div>
+              <div class="col-sm">
+                Sunday
+              </div>
+            </div>
+
+
+
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column 4-->
+          <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12 mb-4 px-5">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4 childheading fs-4">Get In Touch</h6>
+            <p><i class="fas fa-home me-3 childheading"></i> New York, NY 10012, US</p>
+            <p>
+              <i class="fas fa-envelope me-3 childheading"></i>
+              info@example.com
+            </p>
+            <p><i class="fas fa-phone me-3 childheading"></i> +91 9464419811</p>
+            <p><i class="fas fa-print me-3 childheading"></i> +01 9876543210</p>
+          </div>
+          <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <section class="text-center">
+      <footer class="bg-dark text-center text-white">
+        <!-- Grid container -->
+        <div class="container p-4 pb-0">
+          <!-- Section: Social media -->
+          <section class="mb-4">
+            <!-- Facebook -->
+            <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button"><i
+                class="fab fa-facebook-f  fa-xl"></i></a>
+
+            <!-- Twitter -->
+            <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button"><i
+                class="fab fa-twitter fa-xl"></i></a>
+
+            <!-- Google -->
+            <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button"><i
+                class="fab fa-google fa-xl"></i></a>
+
+            <!-- Instagram -->
+            <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button"><i
+                class="fab fa-instagram fa-xl"></i></a>
+
+            <!-- Linkedin -->
+            <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button"><i
+                class="fab fa-linkedin-in fa-xl"></i></a>
+
+            <!-- Github -->
+            <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button"><i
+                class="fab fa-github fa-xl"></i></a>
+          </section>
+          <!-- Section: Social media -->
+        </div>
+        <!-- Grid container -->
+
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+          © 2023 Copyright:
+          <a class="text-white" href="https://mdbootstrap.com/">Made by APJPKP</a>
+        </div>
+        <!-- Copyright -->
+      </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      
+  <!-- Modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl justify-content-center">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Fill Form To Get Appointment</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body items-align-center">
+          <div class="col-lg-10 col-md-12 col-sm-12 col-xs-12 px-5 py-2">
+            <div class="col-12">
+              <h6 class="text-primary fs-5 fw-bold smallheading"><span class="childheading">Make An Appointment</span>
+              </h6>
+              <h1 class="fw-normal text-secondary fs-2 text-uppercase mb-4">We Are Here For You</h1>
+            </div>
+            <form action="https://formsubmit.co/44d54d911aae65268cec104d4f659196" method="POST"
+              class="row g-1 needs-validation" novalidate autocomplete="off">
+              <div class="col-sm-12 col-md-12 col-lg-6 col-12">
+                <label for="validationCustomname" class="form-label">First name</label>
+                <input type="text" class="form-control" id="validationCustomname" name="name" value="Alex" required>
+                <div class="valid-feedback">
+                  Looks good!
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-12 col-lg-6 col-12">
+                <label for="validationCustommobile" class="form-label">Mobile No</label>
+                <input type="text" class="form-control" id="validationCustommobile" name="mobile" value="" required>
+                <div class="invalid-feedback">
+                  Please provide Mobile No.
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-12 col-lg-6 col-12">
+                <label for="validationCustomemail" class="form-label">Email Id</label>
+                <div class="input-group has-validation">
+                  <input type="text" class="form-control" id="validationCustomemail" name="email" value=""
+                    aria-describedby="inputGroupPrepend" required>
+                  <div class="invalid-feedback">
+                    Fill Your @Email.
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-12 col-lg-6 col-12">
+                <label for="validationCustomdate" class="form-label">Preffered Date</label>
+                <input type="text" class="form-control" id="validationCustomdate" name="date" value="" required>
+                <div class="invalid-feedback">
+                  Please provide a Date.
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-12 col-lg-6 col-12">
+                <label for="validationCustomtime" class="form-label">Preffered Time</label>
+                <select class="form-select" id="validationCustomtime" name="time" required>
+                  <option selected disabled value="">Choose...</option>
+                  <option> 8am - 9am</option>
+                  <option> 9am - 10am</option>
+                  <option>10am - 11am</option>
+                  <option>11am - 12pm</option>
+                  <option>12pm - 1pm</option>
+                </select>
+                <div class="invalid-feedback">
+                  Please select Time Slot.
+                </div>
+              </div>
+              <div class="col-sm-12 col-md-12 col-lg-6">
+                <label for="validationCustomtime" class="form-label">Consultation For</label>
+                <select class="form-select" id="validationCustomtime" name="reason" required>
+                  <option selected disabled value="">Choose...</option>
+                  <option>Choose Service#1</option>
+                  <option>Choose Service#2</option>
+                  <option>Choose Service#3</option>
+                  <option>Choose Service#4</option>
+                  <option>Choose Service#5</option>
+                </select>
+                <div class="invalid-feedback">
+                  Please select Time Slot.
+                </div>
+              </div>
+              <div class="col-12 mt-3">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
+                  <label class="form-check-label" for="invalidCheck">
+                    Agree to terms and conditions
+                  </label>
+                  <div class="invalid-feedback">
+                    You must agree before submitting.
+                  </div>
+                </div>
+              </div>
+
+              <input type="hidden" name="_subject" value="New Form Submission Done!">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_cc" value="jayantpchp@gmail.com">
+              <input type="hidden" name="_next" value="https://hexahospital.netlify.app/">
+              <input type="text" name="_honey" style="display:none">
+              <input type="hidden" class="hidden" name="_blacklist" value="spammy pattern, banned term, phrase">
+
+              <div class="col-5">
+                <button class="btn btn-success rounded-5" type="submit">Submit form</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+  <script>
+    (function () {
+      'use strict'
+
+      // Fetch all the forms we want to apply custom Bootstrap validation styles to
+      var forms = document.querySelectorAll('.needs-validation')
+
+      // Loop over them and prevent submission
+      Array.prototype.slice.call(forms)
+        .forEach(function (form) {
+          form.addEventListener('submit', function (event) {
+            if (!form.checkValidity()) {
+              event.preventDefault()
+              event.stopPropagation()
+            }
+
+            form.classList.add('was-validated')
+          }, false)
+        })
+    })()
+  </script>
